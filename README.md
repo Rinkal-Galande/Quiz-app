@@ -3,7 +3,7 @@
 
 A simple JavaScript quiz with instant feedback and a final score.
 
-**Live demo:** https://your-username.github.io/quiz-app/
+**Live demo:** https://rinkal-galande.github.io/Quiz-app/
 
 ## Features
 - 5 multiple-choice questions
