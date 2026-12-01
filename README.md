@@ -19,5 +19,3 @@ HTML, CSS, JavaScript
 - Updating the page with the DOM
 - Handling click events
 
-## Run locally
-Download the files and open `index.html` in a browser.
